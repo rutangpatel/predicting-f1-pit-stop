@@ -1,4 +1,4 @@
-# F1 Pit Stop Prediction — Kaggle Playground Series S6E5
+# F1 Pit Stop Prediction - Kaggle Playground Series S6E5
 
 ## Result
 - Private Leaderboard Score: 0.95155
